@@ -20,24 +20,25 @@ Nothing publishes by itself: posts are scheduled with `autoPublish: false`, so a
    - Metricool `getScheduledPosts` for the last 60 days (published posts are returned too).
    - Windsor `get_data`, connector `instagram`, fields media_caption, media_type, timestamp, media_permalink, date_preset `last_29dT` (catches posts the owner made himself).
    Note every topic, message and photo used. The owner also posts himself (Instagram, TikTok, X, YouTube), so respect what you see there.
-3. **Pick two different topics** from `topics.md` that are not in the last 60 days, preferring ones that fit this month. Vary the format from yesterday (list, single tip, plant of the week, myth vs fact, then/now, quiz). Do not reuse a photo that was used in the last 7 days unless unavoidable.
-4. **Check facts:** run a quick web search for every plant fact or number you use. If a source doesn't confirm it, drop the claim.
-5. **Build** (in this repo's folder):
+3. **Friday lesson:** if today is Friday, the reel is a "Lesson of the week" from `topics.md` (the post is any other topic). If Friday was missed, do the lesson on the next day.
+4. **Pick two different topics** from `topics.md` that are not in the last 60 days, preferring ones that fit this month. Vary the format from yesterday (list, single tip, plant of the week, myth vs fact, then/now, quiz). Do not reuse a photo that was used in the last 7 days unless unavoidable.
+5. **Check facts:** run a quick web search for every plant fact or number you use. If a source doesn't confirm it, drop the claim.
+6. **Build** (in this repo's folder):
    - Post: write `specs/YYYY-MM-DD/post.json` and run `python3 make_post.py specs/YYYY-MM-DD/post.json media/YYYY-MM-DD/post.jpg`.
      Spec keys: `eyebrow`, `title`, `en`, either `items` (up to 6, each `ar`, `sub`, `en`) or `photo` (a file in kit/photos) with `body`, and `note`. The script prints OVERFLOW if text doesn't fit: shorten it and render again.
    - Reel: write `specs/YYYY-MM-DD/reel.json` and run `python3 make_reel.py specs/YYYY-MM-DD/reel.json media/YYYY-MM-DD/reel.mp4`.
      Scenes: 2 to 4. Photo scenes `{"photo","tag"?, "ar","en","dur","size"?}`; design scenes without a photo `{"big"? (an emoji or number), "ar","en","dur","bg"?}`. End card `{"ar","en"}`. Keep it 8 to 16 seconds and keep each Arabic line short.
    - Look at the result before scheduling: open post.jpg, and grab 3 frames of the reel with ffmpeg (`-ss` before `-i`) and look at them. Fix overlaps, cut-off text, wrong direction.
-6. **Upload**: `git add` the media, specs and log, commit ("Daily YYYY-MM-DD: <topics>") and `git push`. Public links:
+7. **Upload**: `git add` the media, specs and log, commit ("Daily YYYY-MM-DD: <topics>") and `git push`. Public links:
    `https://raw.githubusercontent.com/kwtmail-ui/seedinsand-media/main/media/YYYY-MM-DD/post.jpg` and `.../reel.mp4`. Wait ~30 s after pushing, then schedule.
-7. **Schedule in Metricool** with `createScheduledPost`, date today 20:00 +03:00, `publicationDate {"dateTime":"YYYY-MM-DDT20:00:00","timezone":"Asia/Kuwait"}`, `autoPublish: false`, `draft: false`:
+8. **Schedule in Metricool** with `createScheduledPost`, date today 20:00 +03:00, `publicationDate {"dateTime":"YYYY-MM-DDT20:00:00","timezone":"Asia/Kuwait"}`, `autoPublish: false`, `draft: false`:
    - Post: providers `[{"network":"instagram"}]`, `instagramData {"type":"POST","isAiGenerated":<true if a kit photo is used>}`, media the post link.
    - Reel: providers instagram, tiktok, youtube; `instagramData {"type":"REEL","showReelOnFeed":true,"isAiGenerated":<...>}`, `tiktokData {"privacyOption":"PUBLIC_TO_EVERYONE","title":"<short Arabic title>","commercialContentOwnBrand":true,"isAigc":<...>}`, `youtubeData {"title":"<Arabic title> | Seed in Sand","type":"short","privacy":"public","madeForKids":false,"isAiGeneratedContent":<...>,"tags":[...]}`.
    - Captions: Arabic first (2 to 4 short lines), then a short English version, then 5 to 7 hashtags such as #بذرة_في_الرمال #مشاتل_الكويت #نباتات #زراعة #الكويت #SeedInSand #KuwaitPlants. End with "🔗 الرابط في البايو / Link in bio" only when it fits.
    - If the time is already past 20:00 when you run, schedule for tomorrow 20:00 and say so.
    - If a network is rejected, schedule the others and report the error.
-8. **Log**: append both entries to `log.json` (date, kind, topic id, title, photos), commit and push.
-9. **Report** in a few lines: the two topics, the captions, the plannerUrl links, and anything that failed.
+9. **Log**: append both entries to `log.json` (date, kind, topic id, title, photos), commit and push.
+10. **Report** in a few lines: the two topics, the captions, the plannerUrl links, and anything that failed.
 
 ## Rules
 - Kit photos are AI-generated or stock images supplied by the owner: set the AI flags to true whenever one is used. Pure design graphics: false.

@@ -62,3 +62,17 @@ Format: `id` · months (all = any month) · post or reel idea
 - `balcony-hot` · 4,5,6,7,8,9 · Plants that survive a hot balcony
 - `office-plants` · all · Plants for the office desk
 - `kids-plant` · all · Planting with kids: easy seeds that sprout in a week
+
+## Lesson of the week (reel, every Friday)
+One short step-by-step planting lesson, 3 to 5 design scenes (one step each, the step number as `big`), then the end card.
+Check every step with a web search; keep it specific to Kuwait (heat, salty water, AC rooms, sandy soil). Mention what you need (pot, soil) without prices.
+- `lesson-palm-offshoot` · 2,3,9,10 · Planting a date palm offshoot (فسيلة)
+- `lesson-repot` · 2,3,10,11 · Repotting a plant that outgrew its pot
+- `lesson-herbs-seed` · 10,11,12,1,2 · Herbs from seed in a balcony pot (coriander, parsley, basil)
+- `lesson-tomato-pot` · 10,11,12,1 · Tomatoes in a pot for the cool season
+- `lesson-lemon-pot` · 2,3,10,11 · A lemon tree in a pot: soil, drainage, sun
+- `lesson-jasmine` · 2,3,10,11 · Planting jasmine (فل) by a wall or trellis
+- `lesson-bougainvillea` · 2,3,4,10 · Planting bougainvillea for lots of flowers
+- `lesson-aloe-pups` · all · Multiplying aloe vera from its pups
+- `lesson-cuttings` · 2,3,10,11 · Growing a new plant from a cutting (pothos or basil)
+- `lesson-drip` · 3,4,5 · Setting up simple drip watering before summer
