@@ -1,0 +1,6 @@
+{"scenes":[
+{"big":"🥀","ar":"نبتتك ذبلانة؟ لا تستعجل بالماي!","en":"Wilting plant? Don't rush to water it.","dur":3.4,"bg":"#FFF1DA"},
+{"big":"💧","ar":"التربة رطبة؟ الماي زايد. وقّف السقي لين تجف.","en":"Soil still wet? Too much water. Stop until it dries.","dur":4.2,"bg":"#46482F","size":80},
+{"big":"🏜️","ar":"التربة ناشفة؟ عطشانة. اسقها لين ينزل الماي من تحت.","en":"Soil dry? It's thirsty. Water until it drains from the bottom.","dur":4.2,"bg":"#E9CB8D","size":80},
+{"big":"☝️","ar":"القاعدة: دخّل إصبعك ٣ إلى ٥ سم. ناشفة؟ اسقِ. رطبة؟ انتظر.","en":"The rule: feel 3 to 5 cm down. Dry? Water. Damp? Wait.","dur":4.6,"bg":"#F7BD8D","size":80}],
+"end":{"ar":"افحص التربة قبل ما تسقي","en":"Check the soil before you water","dur":3.0}}
