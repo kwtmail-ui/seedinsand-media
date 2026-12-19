@@ -1,6 +1,6 @@
 # Daily social playbook: Seed in Sand | بذرة في الرمال
 
-Every day: one image post (Instagram) and one reel (Instagram Reel + TikTok + YouTube Short), scheduled for **20:00 Kuwait time**.
+Every day: one image post (Instagram) and one reel (Instagram Reel + TikTok + YouTube Short), scheduled for **20:00 Kuwait time**, plus one Instagram story at **17:00** that teases tonight's reel.
 Nothing publishes by itself: posts are scheduled with `autoPublish: false`, so at 20:00 Metricool sends the owner a phone notification and he publishes with one tap.
 
 ## About the brand
@@ -14,7 +14,7 @@ Nothing publishes by itself: posts are scheduled with `autoPublish: false`, so a
 - Windsor.ai connector `instagram` can list Instagram media (last 29 days only on the trial).
 
 ## Steps
-1. **Already done today?** Call Metricool `getScheduledPosts` (blogId 8893774, timezone Asia/Kuwait) for today 00:00 to tomorrow 23:59. If a Seed in Sand post or reel is already scheduled for today's 20:00, do not make another one; just report it.
+1. **Already done today?** Call Metricool `getScheduledPosts` (blogId 8893774, timezone Asia/Kuwait) for today 00:00 to tomorrow 23:59. If today's post, reel or story already exists, do not make that one again; make only what is missing and report the rest.
 2. **Check history so nothing repeats:**
    - `log.json` in this repo (every post we made).
    - Metricool `getScheduledPosts` for the last 60 days (published posts are returned too).
@@ -37,8 +37,11 @@ Nothing publishes by itself: posts are scheduled with `autoPublish: false`, so a
    - Captions: Arabic first (2 to 4 short lines), then a short English version, then 5 to 7 hashtags such as #بذرة_في_الرمال #مشاتل_الكويت #نباتات #زراعة #الكويت #SeedInSand #KuwaitPlants. End with "🔗 الرابط في البايو / Link in bio" only when it fits.
    - If the time is already past 20:00 when you run, schedule for tomorrow 20:00 and say so.
    - If a network is rejected, schedule the others and report the error.
-9. **Log**: append both entries to `log.json` (date, kind, topic id, title, photos), commit and push.
-10. **Report** in a few lines: the two topics, the captions, the plannerUrl links, and anything that failed.
+9. **Story** (Instagram only, 1080x1920): write `specs/YYYY-MM-DD/story.json` and run `python3 make_story.py specs/YYYY-MM-DD/story.json media/YYYY-MM-DD/story.jpg`.
+   Spec keys: `pill` (e.g. "الليلة الساعة ٨"), `title` (a hook for tonight's reel, a question works well), `en`, then either `photo` (kit/photos) or up to 4 short `points`, and `time_ar`/`time_en`. It must tease tonight's reel without giving the whole answer, and must not repeat the reel's opening text word for word. Vary it: some days a teaser, some days a quick question or this-or-that.
+   Look at it, push it, and schedule with `createScheduledPost` at today 17:00 (if 17:00 has passed, one hour from now), providers instagram, `instagramData {"type":"STORY","isAiGenerated":<true if a kit photo is used>}`, no `text`, `autoPublish: false`.
+10. **Log**: append the post, reel and story entries (kind post, reel, story) to `log.json` (date, kind, topic id, title, photos), commit and push.
+11. **Report** in a few lines: the topics, the captions, the plannerUrl links, and anything that failed.
 
 ## Rules
 - Kit photos are AI-generated or stock images supplied by the owner: set the AI flags to true whenever one is used. Pure design graphics: false.
