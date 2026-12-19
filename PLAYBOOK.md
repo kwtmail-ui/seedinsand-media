@@ -1,6 +1,6 @@
 # Daily social playbook: Seed in Sand | بذرة في الرمال
 
-Every day: one image post (Instagram) and one reel (Instagram Reel + TikTok + YouTube Short), scheduled for **20:00 Kuwait time**, plus one Instagram story at **17:00** that teases tonight's reel.
+Every day: one image post (Instagram) and one reel (Instagram Reel + TikTok + YouTube Short), scheduled for **18:00 Kuwait time**, plus one Instagram story at **14:00** that teases the evening reel. (Metricool's best-time data, 2026-12-19: 10:00 is the strongest slot, 18:00 second; 20:00 is weak. Review after two weeks of real numbers.)
 Posts publish automatically (`autoPublish: true`). The owner chose this on 2026-12-19 because manual publishing only sends a reminder to the Metricool app, which he wasn't receiving. The run finishes hours before the first item goes out, and the final report lets him delete anything in Metricool before its time.
 
 ## About the brand
@@ -31,15 +31,15 @@ Posts publish automatically (`autoPublish: true`). The owner chose this on 2026-
    - Look at the result before scheduling: open post.jpg, and grab 3 frames of the reel with ffmpeg (`-ss` before `-i`) and look at them. Fix overlaps, cut-off text, wrong direction.
 7. **Upload**: `git add` the media, specs and log, commit ("Daily YYYY-MM-DD: <topics>") and `git push`. Public links:
    `https://raw.githubusercontent.com/kwtmail-ui/seedinsand-media/main/media/YYYY-MM-DD/post.jpg` and `.../reel.mp4`. Wait ~30 s after pushing, then schedule.
-8. **Schedule in Metricool** with `createScheduledPost`, date today 20:00 +03:00, `publicationDate {"dateTime":"YYYY-MM-DDT20:00:00","timezone":"Asia/Kuwait"}`, `autoPublish: true`, `draft: false`:
+8. **Schedule in Metricool** with `createScheduledPost`, date today 18:00 +03:00, `publicationDate {"dateTime":"YYYY-MM-DDT18:00:00","timezone":"Asia/Kuwait"}`, `autoPublish: true`, `draft: false`:
    - Post: providers `[{"network":"instagram"}]`, `instagramData {"type":"POST","isAiGenerated":<true if a kit photo is used>}`, media the post link.
    - Reel: providers instagram, tiktok, youtube; `instagramData {"type":"REEL","showReelOnFeed":true,"isAiGenerated":<...>}`, `tiktokData {"privacyOption":"PUBLIC_TO_EVERYONE","title":"<short Arabic title>","commercialContentOwnBrand":true,"isAigc":<...>}`, `youtubeData {"title":"<Arabic title> | Seed in Sand","type":"short","privacy":"public","madeForKids":false,"isAiGeneratedContent":<...>,"tags":[...]}`.
    - Captions: Arabic first (2 to 4 short lines), then a short English version, then 5 to 7 hashtags such as #بذرة_في_الرمال #مشاتل_الكويت #نباتات #زراعة #الكويت #SeedInSand #KuwaitPlants. End with "🔗 الرابط في البايو / Link in bio" only when it fits.
-   - If the time is already past 20:00 when you run, schedule for tomorrow 20:00 and say so.
+   - If the time is already past 18:00 when you run, schedule for tomorrow 18:00 and say so.
    - If a network is rejected, schedule the others and report the error.
 9. **Story** (Instagram only, 1080x1920): write `specs/YYYY-MM-DD/story.json` and run `python3 make_story.py specs/YYYY-MM-DD/story.json media/YYYY-MM-DD/story.jpg`.
    Spec keys: `pill` (e.g. "الليلة الساعة ٨"), `title` (a hook for tonight's reel, a question works well), `en`, then either `photo` (kit/photos) or up to 4 short `points`, and `time_ar`/`time_en`. It must tease tonight's reel without giving the whole answer, and must not repeat the reel's opening text word for word. Vary it: some days a teaser, some days a quick question or this-or-that.
-   Look at it, push it, and schedule with `createScheduledPost` at today 17:00 (if 17:00 has passed, one hour from now), providers instagram, `instagramData {"type":"STORY","isAiGenerated":<true if a kit photo is used>}`, no `text`, `autoPublish: true`.
+   Look at it, push it, and schedule with `createScheduledPost` at today 14:00 (if 14:00 has passed, one hour from now), providers instagram, `instagramData {"type":"STORY","isAiGenerated":<true if a kit photo is used>}`, no `text`, `autoPublish: true`.
 10. **Log**: append the post, reel and story entries (kind post, reel, story) to `log.json` (date, kind, topic id, title, photos), commit and push.
 11. **Report** in a few lines: the topics, the captions, the plannerUrl links, and anything that failed.
 
@@ -48,5 +48,7 @@ Posts publish automatically (`autoPublish: true`). The owner chose this on 2026-
 - Never invent customer reviews, testimonials, nursery names, prices or launch dates. Never name a real nursery or person without consent.
 - No pesticide or chemical dosing advice: point people to a licensed nursery.
 - No images from the web. Only kit/photos, kit/pots, or designs made by the scripts.
-- Never delete or edit anything already published. Never publish immediately: always schedule at the set times (17:00 story, 20:00 post and reel) so the owner has time to stop anything.
+- Never delete or edit anything already published. Never publish immediately: always schedule at the set times (14:00 story, 18:00 post and reel) so the owner has time to stop anything.
 - Keep the repo tidy: one folder per day under media/ and specs/.
+
+- Special reels the owner asks for (for example ink-plant reels made from his own phone clips) may be scheduled at 10:00 on another day. Check log.json so the daily reel doesn't clash with one on the same topic.
