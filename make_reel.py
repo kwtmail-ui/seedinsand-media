@@ -60,7 +60,7 @@ for i in range(n):
     fin = f",fade=t=in:st={starts[i]+X/2:.2f}:d=0.4:alpha=1" if i else ""
     fl.append(f"[{k}:v]format=rgba{fin},fade=t=out:st={starts[i+1]-0.35:.2f}:d=0.4:alpha=1[t{i}]")
     fl.append(f"[{base}][t{i}]overlay=0:0:format=auto[b{i}]"); base = f"b{i}"; k += 1
-fl.append(f"[{base}]format=yuv420p,fade=t=in:st=0:d=0.5,fade=t=out:st={total-0.5:.2f}:d=0.5[vout]")
+fl.append(f"[{base}]format=yuv420p,fade=t=out:st={total-0.5:.2f}:d=0.5[vout]")
 cmd = ["ffmpeg", "-y", "-loglevel", "error", *inp, "-f", "lavfi", "-t", f"{total:.2f}", "-i", "anullsrc=r=44100:cl=stereo",
        "-filter_complex", ";".join(fl), "-map", "[vout]", "-map", f"{k}:a", "-c:v", "libx264", "-preset", "veryfast", "-crf", "18",
        "-pix_fmt", "yuv420p", "-r", "30", "-c:a", "aac", "-b:a", "96k", "-shortest", "-movflags", "+faststart", out]
