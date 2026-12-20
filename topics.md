@@ -62,6 +62,7 @@ Format: `id` · months (all = any month) · post or reel idea
 - `balcony-hot` · 4,5,6,7,8,9 · Plants that survive a hot balcony
 - `office-plants` · all · Plants for the office desk
 - `kids-plant` · all · Planting with kids: easy seeds that sprout in a week
+- `choose-healthy` · all · How to pick a healthy plant at the nursery (leaf undersides, roots, buds)
 
 ## Lesson of the week (reel, every Friday)
 One short step-by-step planting lesson, 3 to 5 design scenes (one step each, the step number as `big`), then the end card.

@@ -1,0 +1,29 @@
+{
+ "eyebrow": "دليل الشراء",
+ "title": "٤ علامات لنبتة صحية",
+ "en": "4 signs of a healthy plant, before you buy",
+ "photo": "nursery.jpg",
+ "items": [
+  {
+   "ar": "تحت الورق نظيف",
+   "sub": "اقلب الورقة ودوّر على حشرات",
+   "en": "Clean leaf undersides"
+  },
+  {
+   "ar": "جذور مرتاحة",
+   "sub": "مو ملتفة ولا طالعة من تحت",
+   "en": "Roots not circling"
+  },
+  {
+   "ar": "ورق مشدود",
+   "sub": "لونه طبيعي، مو ذبلان",
+   "en": "Firm, healthy leaves"
+  },
+  {
+   "ar": "براعم وايد",
+   "sub": "مو بس زهور مفتّحة",
+   "en": "Plenty of buds"
+  }
+ ],
+ "note": ""
+}
