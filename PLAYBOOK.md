@@ -38,6 +38,7 @@ Posts publish automatically (`autoPublish: true`). The owner chose this on 2026-
    - Captions: Arabic first (2 to 4 short lines), then a short English version, then 5 to 7 hashtags such as #بذرة_في_الرمال #مشاتل_الكويت #نباتات #زراعة #الكويت #SeedInSand #KuwaitPlants. End with "🔗 الرابط في البايو / Link in bio" only when it fits.
    - If the time is already past 18:00 when you run, schedule for tomorrow 18:00 and say so.
    - If a network is rejected, schedule the others and report the error.
+   - YouTube's "Could not upload video thumbnail" warning is expected (custom Shorts covers need a verified channel). If the Short itself published, don't report it as a failure (owner, 2026-12-21).
 9. **Story** (Instagram only, 1080x1920): write `specs/YYYY-MM-DD/story.json` and run `python3 make_story.py specs/YYYY-MM-DD/story.json media/YYYY-MM-DD/story.jpg`.
    Spec keys: `pill` (e.g. "الليلة الساعة ٨"), `title` (a hook for tonight's reel, a question works well), `en`, then either `photo` (kit/photos) or up to 4 short `points`, and `time_ar`/`time_en`. It must tease tonight's reel without giving the whole answer, and must not repeat the reel's opening text word for word. Vary it: some days a teaser, some days a quick question or this-or-that.
    Look at it, push it, and schedule with `createScheduledPost` at today 14:00 (if 14:00 has passed, one hour from now), providers instagram, `instagramData {"type":"STORY","isAiGenerated":<true if a kit photo is used>}`, no `text`, `autoPublish: true`.
