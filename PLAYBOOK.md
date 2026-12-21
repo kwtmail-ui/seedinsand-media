@@ -53,4 +53,5 @@ Posts publish automatically (`autoPublish: true`). The owner chose this on 2026-
 - Never delete or edit anything already published. Never publish immediately: always schedule at the set times (14:00 story, 18:00 post and reel) so the owner has time to stop anything.
 - Keep the repo tidy: one folder per day under media/ and specs/.
 
+- **Brand character (owner, 2026-12-22):** the boy in `kit/characters/boy/` is the face of the coming short videos. Read its README before making any AI video and keep his look the same. Daily runs may use his reference pictures as photo scenes in reels or stories (AI flags true), but must not spend vidIQ credits without the owner's yes.
 - Special reels the owner asks for (for example ink-plant reels made from his own phone clips) may be scheduled at 10:00 on another day. Check log.json so the daily reel doesn't clash with one on the same topic.
