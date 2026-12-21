@@ -1,1 +1,153 @@
-[{"date": "2026-12-15", "kind": "post", "topic": "coming-soon", "title": "كل مشاتل الكويت… في مكان واحد (image)", "photos": ["tree.jpg"], "note": "Posted by Claude. The account owner had already posted a similar 'Register now' reel on 2026-12-10. Never repeat the coming-soon message."}, {"date": "2026-12-15", "kind": "reel", "topic": "coming-soon", "title": "Coming soon reel", "photos": ["tree.jpg", "shadenet.jpg", "arrive.jpg", "water.jpg", "hands.jpg"]}, {"date": "2026-12-17", "kind": "post", "topic": "cal-dec", "title": "ماذا نزرع في ديسمبر بالكويت؟", "photos": []}, {"date": "2026-12-17", "kind": "reel", "topic": "memory-palm", "title": "ازرع ذكرى", "photos": ["then.jpg", "now.jpg"]}, {"date": "2026-12-18", "kind": "post", "topic": "potw-snake", "title": "جلد النمر… نبتة ما تتعبك", "photos": ["indoor.jpg"]}, {"date": "2026-12-18", "kind": "reel", "topic": "overwater", "title": "نبتتك ذبلانة؟ لا تستعجل بالماي", "photos": []}, {"date": "2026-12-19", "kind": "story", "topic": "lesson-teaser", "title": "درس الزراعة الأسبوعي: أول درس الليلة", "photos": []}, {"date": "2026-12-19", "kind": "post", "topic": "winter-flowers", "title": "٦ زهور تحب برد الكويت", "photos": []}, {"date": "2026-12-19", "kind": "reel", "topic": "lesson-herbs-seed", "title": "درس الأسبوع: كزبرة من بذرة لمطبخك", "photos": [], "note": "First Lesson of the week (missed Friday 2026-12-18). Covers coriander only."}, {"date": "2026-12-20", "kind": "reel", "topic": "ink-plants", "title": "مع بذرة في الرمال نباتاتك بالحفظ والصون (ink plants on owner's clip, 10:00)", "photos": ["owner clip VID_20261219_143618"]}, {"date": "2026-12-20", "kind": "story", "topic": "myth-ice-teaser", "title": "تسقي نباتاتك بالثلج؟ (question, 14:00)", "photos": []}, {"date": "2026-12-20", "kind": "post", "topic": "choose-healthy", "title": "٤ علامات لنبتة صحية", "photos": ["nursery.jpg"]}, {"date": "2026-12-20", "kind": "reel", "topic": "myth-ice", "title": "مكعبات ثلج بدل الماي… صح ولا خطأ؟", "photos": []}, {"date": "2026-12-21", "kind": "reel", "topic": "profile-vine", "title": "حتى نبتتك تحب نفسها (sprout vine wraps the Instagram profile and likes its own post, 10:00)", "photos": ["profile screenshot"]}, {"date": "2026-12-21", "kind": "story", "topic": "salt-water-teaser", "title": "شنو هالطبقة البيضا على التربة؟ (quiz, 14:00)", "photos": []}, {"date": "2026-12-21", "kind": "post", "topic": "potw-bougainvillea", "title": "الجهنمية: شمس وألوان", "photos": ["courtyard-nosky.jpg"]}, {"date": "2026-12-21", "kind": "reel", "topic": "salt-water", "title": "قشرة بيضا على تربة نبتتك؟", "photos": []}, {"date": "2026-12-23", "kind": "reel", "topic": "plants-peace", "title": "النباتات تجيب لك الراحة (AI clip via vidIQ: crying boy, plants grow from his tears; 10:00)", "photos": ["AI clip MiniMax H3 (vidIQ)"]}]
+[
+ {
+  "date": "2026-12-15",
+  "kind": "post",
+  "topic": "coming-soon",
+  "title": "كل مشاتل الكويت… في مكان واحد (image)",
+  "photos": [
+   "tree.jpg"
+  ],
+  "note": "Posted by Claude. The account owner had already posted a similar 'Register now' reel on 2026-12-10. Never repeat the coming-soon message."
+ },
+ {
+  "date": "2026-12-15",
+  "kind": "reel",
+  "topic": "coming-soon",
+  "title": "Coming soon reel",
+  "photos": [
+   "tree.jpg",
+   "shadenet.jpg",
+   "arrive.jpg",
+   "water.jpg",
+   "hands.jpg"
+  ]
+ },
+ {
+  "date": "2026-12-17",
+  "kind": "post",
+  "topic": "cal-dec",
+  "title": "ماذا نزرع في ديسمبر بالكويت؟",
+  "photos": []
+ },
+ {
+  "date": "2026-12-17",
+  "kind": "reel",
+  "topic": "memory-palm",
+  "title": "ازرع ذكرى",
+  "photos": [
+   "then.jpg",
+   "now.jpg"
+  ]
+ },
+ {
+  "date": "2026-12-18",
+  "kind": "post",
+  "topic": "potw-snake",
+  "title": "جلد النمر… نبتة ما تتعبك",
+  "photos": [
+   "indoor.jpg"
+  ]
+ },
+ {
+  "date": "2026-12-18",
+  "kind": "reel",
+  "topic": "overwater",
+  "title": "نبتتك ذبلانة؟ لا تستعجل بالماي",
+  "photos": []
+ },
+ {
+  "date": "2026-12-19",
+  "kind": "story",
+  "topic": "lesson-teaser",
+  "title": "درس الزراعة الأسبوعي: أول درس الليلة",
+  "photos": []
+ },
+ {
+  "date": "2026-12-19",
+  "kind": "post",
+  "topic": "winter-flowers",
+  "title": "٦ زهور تحب برد الكويت",
+  "photos": []
+ },
+ {
+  "date": "2026-12-19",
+  "kind": "reel",
+  "topic": "lesson-herbs-seed",
+  "title": "درس الأسبوع: كزبرة من بذرة لمطبخك",
+  "photos": [],
+  "note": "First Lesson of the week (missed Friday 2026-12-18). Covers coriander only."
+ },
+ {
+  "date": "2026-12-20",
+  "kind": "reel",
+  "topic": "ink-plants",
+  "title": "مع بذرة في الرمال نباتاتك بالحفظ والصون (ink plants on owner's clip, 10:00)",
+  "photos": [
+   "owner clip VID_20261219_143618"
+  ]
+ },
+ {
+  "date": "2026-12-20",
+  "kind": "story",
+  "topic": "myth-ice-teaser",
+  "title": "تسقي نباتاتك بالثلج؟ (question, 14:00)",
+  "photos": []
+ },
+ {
+  "date": "2026-12-20",
+  "kind": "post",
+  "topic": "choose-healthy",
+  "title": "٤ علامات لنبتة صحية",
+  "photos": [
+   "nursery.jpg"
+  ]
+ },
+ {
+  "date": "2026-12-20",
+  "kind": "reel",
+  "topic": "myth-ice",
+  "title": "مكعبات ثلج بدل الماي… صح ولا خطأ؟",
+  "photos": []
+ },
+ {
+  "date": "2026-12-21",
+  "kind": "reel",
+  "topic": "profile-vine",
+  "title": "حتى نبتتك تحب نفسها (sprout vine wraps the Instagram profile and likes its own post, 10:00)",
+  "photos": [
+   "profile screenshot"
+  ]
+ },
+ {
+  "date": "2026-12-21",
+  "kind": "story",
+  "topic": "salt-water-teaser",
+  "title": "شنو هالطبقة البيضا على التربة؟ (quiz, 14:00)",
+  "photos": []
+ },
+ {
+  "date": "2026-12-21",
+  "kind": "post",
+  "topic": "potw-bougainvillea",
+  "title": "الجهنمية: شمس وألوان",
+  "photos": [
+   "courtyard-nosky.jpg"
+  ]
+ },
+ {
+  "date": "2026-12-21",
+  "kind": "reel",
+  "topic": "salt-water",
+  "title": "قشرة بيضا على تربة نبتتك؟",
+  "photos": []
+ },
+ {
+  "date": "2026-12-23",
+  "kind": "reel",
+  "topic": "plants-peace",
+  "title": "النباتات تجيب لك الراحة (AI clip via vidIQ: crying boy, plants grow from his tears; 10:00)",
+  "photos": [
+   "AI clip MiniMax H3 (vidIQ)"
+  ]
+ }
+]
