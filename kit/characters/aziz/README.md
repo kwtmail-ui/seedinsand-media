@@ -1,4 +1,6 @@
-# Recurring character: the boy (face of Seed in Sand short videos)
+# Recurring character: Aziz | عزيز (face of Seed in Sand short videos)
+
+Name: **Aziz (عزيز)**, chosen by the owner on 2026-12-22. Use the name in captions when he appears.
 
 AI-generated character (not a real child), first made 2026-12-22 with vidIQ MiniMax H3
 for the reel "النباتات تجيب لك الراحة" (media/special/plants-peace). The owner chose him
