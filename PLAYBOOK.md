@@ -32,6 +32,7 @@ Posts publish automatically (`autoPublish: true`). The owner chose this on 2026-
    - Carousel (optional, only when the owner asks for one): write `specs/YYYY-MM-DD/carousel.json` and run `python3 make_carousel.py specs/YYYY-MM-DD/carousel.json media/YYYY-MM-DD/carousel` (slides `cover`, `item` with `big`/`ar`/`sub`/`en`, `end`; 1080x1350 JPEGs `slide_N.jpg`). Schedule the slides in order as `media`. First used 2026-12-22.
    - **Cover (required for every reel):** run `python3 make_cover.py media/YYYY-MM-DD/reel.mp4 <second> "<Arabic title>" "<English line>" media/YYYY-MM-DD/reel_cover.jpg`, picking a second where the picture is clear (never a black, blank or faded frame). The owner asked on 2026-12-20 that no reel ever goes out without a cover. Pass its raw link as `videoThumbnailUrl` when scheduling.
    - Look at the result before scheduling: open post.jpg, and grab 3 frames of the reel with ffmpeg (`-ss` before `-i`) and look at them. Fix overlaps, cut-off text, wrong direction.
+   - **Kuwaiti dialect check (required, owner, 2026-12-22):** before uploading, reread every Arabic line (post, reel, cover, story, captions, titles) against the "Kuwaiti dialect" section below. Check that it sounds like a Kuwaiti speaking, that pronouns match the subject, and that ة is not written as ه. If you are unsure of a phrase, use a simpler one you are sure of. Published pictures can't be edited, so catch it here.
 7. **Upload**: `git add` the media, specs and log, commit ("Daily YYYY-MM-DD: <topics>") and `git push`. Public links:
    `https://raw.githubusercontent.com/kwtmail-ui/seedinsand-media/main/media/YYYY-MM-DD/post.jpg` and `.../reel.mp4`. Wait ~30 s after pushing, then schedule.
 8. **Schedule in Metricool** with `createScheduledPost`, date today 18:00 +03:00, `publicationDate {"dateTime":"YYYY-MM-DDT18:00:00","timezone":"Asia/Kuwait"}`, `autoPublish: true`, `draft: false`:
@@ -46,6 +47,11 @@ Posts publish automatically (`autoPublish: true`). The owner chose this on 2026-
    Look at it, push it, and schedule with `createScheduledPost` at today 14:00 (if 14:00 has passed, one hour from now), providers instagram, `instagramData {"type":"STORY","isAiGenerated":<true if a kit photo is used>}`, no `text`, `autoPublish: true`.
 10. **Log**: append the post, reel and story entries (kind post, reel, story) to `log.json` (date, kind, topic id, title, photos), commit and push.
 11. **Report** in a few lines: the topics, the captions, the plannerUrl links, and anything that failed.
+
+## Kuwaiti dialect (owner's corrections; add each new one here)
+- «منو يدير **باله** على نباتاتك؟», not «يدير بالك». The pronoun follows the person doing the caring: هو يدير باله، هي تدير بالها، إنت دير بالك.
+- «كل ورقة **تسولف** عن وقتك», not «تحكي». Prefer everyday Kuwaiti words to standard or other-dialect ones.
+- Spelling: «النبتة»، «بذرة»، «ورقة» with ة, even when the owner's draft has ه.
 
 ## Rules
 - Kit photos are AI-generated or stock images supplied by the owner: set the AI flags to true whenever one is used. Pure design graphics: false.
