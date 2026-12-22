@@ -1,6 +1,40 @@
-{"scenes":[
-{"big":"✈️","ar":"مسافر أسبوع؟ منو بيسقي نباتاتك؟","en":"Away for a week? Who'll water your plants?","dur":3.2,"bg":"#46482F"},
-{"photo":"water.jpg","tag":"قبل السفر","ar":"اسقِها زين قبل لا تطلع، وفضّ الماي من الصحن.","en":"Water well before you go, then empty the saucer.","dur":4.0,"size":60},
-{"big":"🌤️","ar":"بعّدها عن الشمس المباشرة لمكان أبرد، تنشف أبطأ.","en":"Move them out of direct sun to a cooler spot: they dry out slower.","dur":4.0,"bg":"#E9CB8D","size":76},
-{"big":"🧵","ar":"أصيص كبير؟ فتيل من سطل ماي لين التربة.","en":"Big pot? Run a wick from a water bucket into the soil.","dur":4.0,"bg":"#F7BD8D","size":76}],
-"end":{"ar":"ترجع… وتلقاها بانتظارك","en":"Come home to happy plants","dur":2.8}}
+{
+"scenes": [
+{
+"big": "🥀",
+"ar": "رجعت من السفر… ولقيت نباتاتك ذبلانة؟",
+"en": "Back from a trip… to wilted plants?",
+"dur": 3.0,
+"bg": "#46482F"
+},
+{
+"photo": "water.jpg",
+"tag": "قبل السفر",
+"ar": "اسقِها زين قبل لا تطلع، وفضّ الماي من الصحن.",
+"en": "Water well before you go, then empty the saucer.",
+"dur": 4.0,
+"size": 60
+},
+{
+"big": "🌤️",
+"ar": "بعّدها عن الشمس المباشرة لمكان أبرد، تنشف أبطأ.",
+"en": "Move them out of direct sun to a cooler spot: they dry out slower.",
+"dur": 4.0,
+"bg": "#E9CB8D",
+"size": 76
+},
+{
+"big": "🧵",
+"ar": "أصيص كبير؟ فتيل من سطل ماي لين التربة.",
+"en": "Big pot? Run a wick from a water bucket into the soil.",
+"dur": 4.0,
+"bg": "#F7BD8D",
+"size": 76
+}
+],
+"end": {
+"ar": "ترجع… وتلقاها بانتظارك",
+"en": "Come home to happy plants",
+"dur": 2.8
+}
+}
