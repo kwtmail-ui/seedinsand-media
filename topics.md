@@ -77,3 +77,4 @@ Check every step with a web search; keep it specific to Kuwait (heat, salty wate
 - `lesson-aloe-pups` · all · Multiplying aloe vera from its pups
 - `lesson-cuttings` · 2,3,10,11 · Growing a new plant from a cutting (pothos or basil)
 - `lesson-drip` · 3,4,5 · Setting up simple drip watering before summer
+- `lesson-radish` · 11,12,1,2 · Radish from seed in a pot, seed to salad in 4 to 6 weeks

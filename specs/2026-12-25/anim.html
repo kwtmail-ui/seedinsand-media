@@ -1,0 +1,89 @@
+<!doctype html><html dir="rtl"><meta charset="utf-8"><style>
+@font-face{font-family:A;src:url(../../kit/fonts/Almarai-Bold.ttf);font-weight:700}
+@font-face{font-family:A;src:url(../../kit/fonts/Almarai-ExtraBold.ttf);font-weight:800}
+*{margin:0;box-sizing:border-box}body{width:1080px;height:1920px;overflow:hidden;font-family:A;background:#FFF1DA}
+canvas{position:absolute;inset:0}
+#pill{position:absolute;top:210px;left:0;right:0;text-align:center}#pill span{background:#46482F;color:#FFF1DA;font-weight:800;font-size:38px;border-radius:99px;padding:14px 38px;display:inline-block}
+.t{position:absolute;top:310px;left:70px;right:70px;text-align:center;color:#33352A;opacity:0}
+.t b{display:block;font-weight:800;font-size:84px;line-height:1.28}.t i{display:block;font-style:normal;direction:ltr;font-weight:700;font-size:38px;color:#8B5D63;margin-top:14px}
+#end{position:absolute;inset:0;background:#46482F;color:#FFF1DA;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:34px;text-align:center;opacity:0;padding:0 80px}
+#end b{font-weight:800;font-size:84px;line-height:1.3}#end i{font-style:normal;direction:ltr;font-weight:700;font-size:40px;color:#E9CB8D}#end u{text-decoration:none;direction:ltr;font-weight:800;font-size:46px;color:#F7BD8D}
+</style><canvas id="c" width="1080" height="1920"></canvas>
+<div id="pill"><span>درس الأسبوع</span></div>
+<div class="t" data-a="0" data-b="2.5"><b>من بذرة لسلطتك…<br>خلال شهر تقريباً!</b><i>From seed to salad in about a month</i></div>
+<div class="t" data-a="2.7" data-b="5.1"><b>ازرع البذرة<br>بعمق ١ سم</b><i>Sow 1 cm deep</i></div>
+<div class="t" data-a="5.2" data-b="7.5"><b>خلّ بين كل وحدة<br>والثانية ٥ سم</b><i>Leave 5 cm between them</i></div>
+<div class="t" data-a="7.6" data-b="10.1"><b>شمس، وماي منتظم<br>عشان ما يتشقق</b><i>Sun and steady water, so they don't split</i></div>
+<div class="t" data-a="10.2" data-b="12.9"><b>من ٤ إلى ٦ أسابيع<br>ويكبر تحت التربة</b><i>4 to 6 weeks, growing underground</i></div>
+<div class="t" data-a="13" data-b="15.4"><b>اسحبه… وبالعافية!</b><i>Pull it up and enjoy</i></div>
+<div id="end"><div id="logo"></div><b>شنو تبي<br>الدرس الجاي؟</b><i>What should we grow next?</i><u>seedinsand.com</u></div>
+<script>
+const g=document.getElementById('c').getContext('2d');
+const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)),P=(t,a,b)=>cl((t-a)/(b-a)),es=x=>x*x*(3-2*x),back=x=>{const c=1.9;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+const S=1130,X=[320,540,760];let seed=7;const rnd=()=>(seed=(seed*16807)%2147483647)/2147483647;
+const specks=[...Array(170)].map(()=>[rnd(),rnd(),rnd()]),dirt=[...Array(42)].map(()=>[rnd()*2-1,rnd(),rnd()]);
+function rr(x,y,w,h,r){g.beginPath();g.roundRect(x,y,w,h,r)}
+function leaf(len,ang,col){g.save();g.rotate(ang);g.beginPath();g.moveTo(0,0);
+ g.bezierCurveTo(-len*.10,-len*.3,-len*.10,-len*.35,-len*.16,-len*.45);g.bezierCurveTo(-len*.34,-len*.62,-len*.26,-len*.98,0,-len);
+ g.bezierCurveTo(len*.26,-len*.98,len*.34,-len*.62,len*.16,-len*.45);g.bezierCurveTo(len*.10,-len*.35,len*.10,-len*.3,0,0);
+ g.fillStyle=col;g.fill();g.strokeStyle='rgba(255,241,218,.45)';g.lineWidth=Math.max(2,len*.022);g.beginPath();g.moveTo(0,-len*.08);g.lineTo(0,-len*.86);g.stroke();g.restore()}
+// grow: 0 seed .. 1 ripe; lift px; face
+function radish(x,grow,lift,face,t,rot=0){g.save();g.translate(x,S+46-lift);g.rotate(rot);
+ if(grow<.02){g.fillStyle='#F7BD8D';g.beginPath();g.ellipse(0,0,15,12,.4,0,7);g.fill();g.restore();return}
+ const R=12+84*es(cl((grow-.3)/.7)),cy=R*.75-10,sw=Math.sin(t*2.2+x)*.05;
+ // tail
+ g.strokeStyle='#F6DDE0';g.lineWidth=4+R*.05;g.lineCap='round';g.beginPath();g.moveTo(0,cy+R*.8);g.quadraticCurveTo(12*Math.sin(x),cy+R*1.2,4,cy+R*1.15+60*cl(grow*3));g.stroke();
+ // leaves
+ const L=60*cl(grow/.15)+270*es(cl((grow-.12)/.88));g.save();g.translate(0,cy-R*.86);
+ if(grow<.25){g.strokeStyle='#8FA05A';g.lineWidth=9;const h=(56+cy-R*.86)*cl(grow/.12);g.beginPath();g.moveTo(0,0);g.lineTo(0,-h);g.stroke();g.translate(0,-h);leaf(L*.75,-.95,'#7C9147');leaf(L*.75,.95,'#8FA05A')}
+ else{leaf(L*.8,-.85+sw,'#5F7436');leaf(L*.8,.85+sw,'#5F7436');leaf(L*.97,-.42+sw,'#7C9147');leaf(L*.97,.42+sw,'#7C9147');leaf(L*1.05,sw,'#8FA05A')}
+ g.restore();
+ // root
+ const gr=g.createLinearGradient(0,cy-R,0,cy+R*1.15);gr.addColorStop(0,'#C73B5E');gr.addColorStop(.68,'#DB5A78');gr.addColorStop(.86,'#FBE7E6');gr.addColorStop(1,'#FFF8EC');
+ g.fillStyle=gr;g.beginPath();g.moveTo(0,cy-R);g.bezierCurveTo(R*1.3,cy-R*1.02,R*1.2,cy+R*.75,0,cy+R*1.08);g.bezierCurveTo(-R*1.2,cy+R*.75,-R*1.3,cy-R*1.02,0,cy-R);g.fill();
+ g.fillStyle='rgba(255,255,255,.35)';g.beginPath();g.ellipse(-R*.48,cy-R*.4,R*.13,R*.26,.5,0,7);g.fill();
+ if(face>0){g.globalAlpha=face;g.fillStyle='#33352A';const bl=(t%1.7)<.1?.15:1;for(const s of[-1,1]){g.beginPath();g.ellipse(s*R*.32,cy-R*.02,R*.09,R*.12*bl,0,0,7);g.fill()}
+  g.strokeStyle='#33352A';g.lineWidth=R*.06;g.beginPath();g.arc(0,cy+R*.1,R*.22,.25,Math.PI-.25);g.stroke();g.fillStyle='rgba(247,189,141,.75)';for(const s of[-1,1]){g.beginPath();g.arc(s*R*.56,cy+R*.17,R*.1,0,7);g.fill()}g.globalAlpha=1}
+ g.restore()}
+function burst(x,p){if(p<=0||p>=1)return;g.fillStyle='#6B4A35';for(const d of dirt){const a=d[0]*170*p*1.6,y=-(300*(.4+d[1])*p-520*p*p);g.globalAlpha=1-p*p;g.beginPath();g.arc(x+a,S+y,5+9*d[2],0,7);g.fill()}g.globalAlpha=1}
+function sun(x,y,t){g.save();g.translate(x,y);g.rotate(t*.35);g.fillStyle='#F7BD8D';for(let i=0;i<12;i++){g.rotate(Math.PI/6);rr(-8,-118,16,34,8);g.fill()}g.fillStyle='#E9A94F';g.beginPath();g.arc(0,0,68,0,7);g.fill();g.restore()}
+function pot(){ // cut-away
+ g.fillStyle='rgba(51,53,42,.13)';g.beginPath();g.ellipse(540,1572,430,34,0,0,7);g.fill();
+ g.fillStyle='#9E5835';g.beginPath();g.moveTo(120,1085);g.lineTo(960,1085);g.lineTo(880,1560);g.quadraticCurveTo(876,1580,850,1580);g.lineTo(230,1580);g.quadraticCurveTo(204,1580,200,1560);g.closePath();g.fill();
+ g.save();g.beginPath();g.moveTo(160,1085);g.lineTo(920,1085);g.lineTo(845,1545);g.lineTo(235,1545);g.closePath();g.fillStyle='#FFF1DA';g.fill();g.clip();
+ g.fillStyle='#6B4A35';g.fillRect(100,S,900,500);g.fillStyle='#7D583F';g.fillRect(100,S,900,16);
+ for(const s of specks){g.fillStyle=s[2]>.75?'#E9CB8D':s[2]>.4?'#5A3D2B':'#86624A';g.beginPath();g.arc(160+760*s[0],S+24+400*s[1],3+5*s[2],0,7);g.fill()}g.restore();}
+function rim(){g.fillStyle='#B4683F';rr(96,1066,64,60,18);g.fill();rr(920,1066,64,60,18);g.fill()}
+function render(t){
+ g.clearRect(0,0,1080,1920);const day=P(t,10.2,12.7);
+ // sky pulse during time lapse
+ g.fillStyle='#FFF1DA';g.fillRect(0,0,1080,1920);
+ if(day>0&&day<1){const n=.5-.5*Math.cos(day*Math.PI*2*5);g.fillStyle=`rgba(70,72,47,${.2*n})`;g.fillRect(0,0,1080,1920)}
+ g.fillStyle='#E9CB8D';g.beginPath();g.moveTo(0,1530);g.bezierCurveTo(300,1470,760,1590,1080,1510);g.lineTo(1080,1920);g.lineTo(0,1920);g.fill();
+ g.fillStyle='#DDB974';g.beginPath();g.moveTo(0,1720);g.bezierCurveTo(360,1650,700,1770,1080,1690);g.lineTo(1080,1920);g.lineTo(0,1920);g.fill();
+ if(day>0&&day<1){const q=(day*5)%1;sun(-100+1280*q,900-125*Math.sin(q*Math.PI),t)}
+ else{const s=es(P(t,7.5,8.1))*(1-es(P(t,10,10.2)))+es(P(t,12.75,13.2));if(s>0)sun(885,790-(1-s)*-0+(1-s)*300,t)}
+ pot();
+ const G=t=>.16*back(P(t,5.2,5.9))+.16*es(P(t,8.2,10))+.68*es(P(t,10.2,12.7));
+ if(t<2.55){ // hook: jump out, wave, rewind to seed
+  const up=P(t,.12,.6),dn=es(P(t,1.75,2.05)),l=185*back(up)*(1-dn),gr=1-es(P(t,2.05,2.5));
+  radish(540,Math.max(gr,0),l,up*(1-dn),t,Math.sin(t*9)*.09*up*(1-dn));burst(540,P(t,.15,1.05))}
+ else if(t<5.2){X.forEach((x,i)=>{const a=2.75+i*.22,f=P(t,a,a+.42);if(f>0){const y=440*(1-f*f);radish(x,0,y,0,t)}});
+  const m=es(P(t,3.7,4.1))*(1-P(t,4.95,5.15));if(m>0){g.globalAlpha=m;g.strokeStyle='#FFF1DA';g.lineWidth=6;g.lineCap='round';g.beginPath();g.moveTo(650,S+4);g.lineTo(650,S+4+42*m);g.moveTo(634,S+4);g.lineTo(666,S+4);g.moveTo(634,S+46);g.lineTo(666,S+46);g.stroke();
+   g.fillStyle='#FFF1DA';rr(572,S+74,156,66,33);g.fill();g.fillStyle='#33352A';g.font='800 38px A';g.textAlign='center';g.direction='rtl';g.fillText('١ سم',650,S+121);g.globalAlpha=1}}
+ else{const pull=i=>{const a=12.95+i*.16;return back(P(t,a,a+.45))};
+  X.forEach((x,i)=>{const p=t>12.95?pull(i):0;radish(x,Math.max(.03,G(t)*(i==1?1:.93)),p*(i==1?270:200),cl(p),t,p?Math.sin(t*8+i*2)*.07:0)});
+  X.forEach((x,i)=>burst(x,P(t,12.98+i*.16,13.9+i*.16)));
+  const m=es(P(t,5.9,6.3))*(1-P(t,7.3,7.5));if(m>0){g.globalAlpha=m;g.strokeStyle='#9E5835';g.lineWidth=7;g.lineCap='round';for(const[a,b]of[[320,540],[540,760]]){const c=(a+b)/2,w=(b-a)/2-34;g.beginPath();g.moveTo(c-w*m,S-150);g.lineTo(c+w*m,S-150);g.moveTo(c-w*m+14,S-164);g.lineTo(c-w*m,S-150);g.lineTo(c-w*m+14,S-136);g.moveTo(c+w*m-14,S-164);g.lineTo(c+w*m,S-150);g.lineTo(c+w*m-14,S-136);g.stroke();g.fillStyle='#9E5835';g.font='800 40px A';g.textAlign='center';g.direction='rtl';g.fillText('٥ سم',c,S-192)}g.globalAlpha=1}
+  // watering can
+  const w=es(P(t,7.65,8.05))*(1-es(P(t,9.75,10.1)));if(w>0){const cx=-260+470*w,cy=850;g.save();g.translate(cx,cy);g.rotate(.32*es(P(t,8,8.25))*(1-es(P(t,9.6,9.8))));
+   g.strokeStyle='#8B5D63';g.lineWidth=24;g.lineCap='round';g.beginPath();g.arc(-70,-20,78,1.9,4.6);g.stroke();g.beginPath();g.moveTo(70,40);g.lineTo(196,-52);g.stroke();g.fillStyle='#8B5D63';rr(-95,-80,180,160,26);g.fill();g.save();g.translate(204,-58);g.rotate(-.63);rr(-8,-36,26,72,10);g.fill();g.restore();g.fillStyle='rgba(255,241,218,.35)';rr(-72,-58,24,112,12);g.fill();g.restore();
+   if(t>8.2&&t<9.75){g.fillStyle='#7FA9B8';for(let i=0;i<34;i++){const q=((t*1.5+i*.137)%1),s=(i*.618)%1,x=420+s*70+q*(s*430-60),y=870+q*q*(S-880);if(t-8.2>q/1.5){g.beginPath();g.ellipse(x,y,6,12,-.2,0,7);g.fill()}}}}
+ }
+ rim();
+ // week counter
+ const k=es(P(t,10.2,10.45))*(1-P(t,12.7,12.95));if(k>0){const wk=Math.min(5,1+Math.floor(day*5));g.globalAlpha=k;g.fillStyle='#46482F';rr(405,1436,270,88,44);g.fill();g.fillStyle='#FFF1DA';g.font='800 46px A';g.textAlign='center';g.direction='rtl';g.fillText('الأسبوع '+'٠١٢٣٤٥'[wk],540,1496);g.globalAlpha=1}
+ document.querySelectorAll('.t').forEach(e=>{const a=+e.dataset.a,b=+e.dataset.b,i=a==0?1:back(P(t,a,a+.32)),o=1-P(t,b-.15,b);e.style.opacity=(a==0?1:P(t,a,a+.15))*o;e.style.transform=`scale(${.86+.14*i})`});
+ const E=es(P(t,15.35,15.8)),el=document.getElementById('end');el.style.opacity=E;document.getElementById('pill').style.opacity=1-E;document.getElementById('logo').style.transform=`scale(${.6+.4*back(P(t,15.5,16.1))})`;
+}
+</script></html>
