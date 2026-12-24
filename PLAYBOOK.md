@@ -1,5 +1,12 @@
 # Daily social playbook: Seed in Sand | بذرة في الرمال
 
+> **Scope change (owner, 2026-12-24): TikTok and YouTube only.** Instagram is now handled by someone else (Muse). This overrides anything below that mentions Instagram.
+> - Make **one reel a day**, scheduled for 18:00 Kuwait time on **tiktok and youtube only**. No image post, no carousel, no story: skip steps "Post" and 9.
+> - Never schedule, publish or change anything on Instagram, even when it is connected in Metricool. `providers` must never contain instagram. Reading Instagram to avoid repeating a topic is fine.
+> - Write captions for TikTok and YouTube: no "link in bio", no Instagram wording. YouTube gets its own title and may have a longer description with seedinsand.com.
+> - **Metricool free plan: 20 published posts per calendar month, one per network, so one reel on two networks uses 2.** The limit was reached on 2026-12-23 and resets on the 1st. Before scheduling, look for "You have reached your Metricool account limit" on this month's recent posts. If it is there, still build, push and log the reel, do not schedule it, and send the owner the links and captions to upload by hand.
+> - Reels made but not yet out on TikTok/YouTube because of the limit: `plants-peace`, `sticker-plant`, `drainage` (2026-12-23). Use these up before making new ones, after checking with Metricool and the log that they are not out already.
+
 Every day: one image post (Instagram) and one reel (Instagram Reel + TikTok + YouTube Short), scheduled for **18:00 Kuwait time**, plus one Instagram story at **14:00** that teases the evening reel. (Metricool's best-time data, 2026-12-19: 10:00 is the strongest slot, 18:00 second; 20:00 is weak. Review after two weeks of real numbers.)
 Posts publish automatically (`autoPublish: true`). The owner chose this on 2026-12-19 because manual publishing only sends a reminder to the Metricool app, which he wasn't receiving. The run finishes hours before the first item goes out, and the final report lets him delete anything in Metricool before its time.
 
@@ -10,7 +17,7 @@ Posts publish automatically (`autoPublish: true`). The owner chose this on 2026-
 - Font: Almarai (OFL, in kit/fonts). Never use other fonts.
 
 ## Accounts
-- Metricool brand blogId **8893774**, timezone **Asia/Kuwait**. Networks: instagram, tiktok, youtube.
+- Metricool brand blogId **8893774**, timezone **Asia/Kuwait**. Networks we post to: tiktok, youtube (instagram belongs to Muse).
 - Windsor.ai connector `instagram` can list Instagram media (last 29 days only on the trial).
 
 ## Steps
