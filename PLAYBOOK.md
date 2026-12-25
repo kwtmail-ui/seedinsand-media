@@ -7,7 +7,7 @@
 > - **Metricool free plan: 20 published posts per calendar month, one per network, so one reel on two networks uses 2.** The limit was reached on 2026-12-23 and resets on the 1st. Before scheduling, look for "You have reached your Metricool account limit" on this month's recent posts. If it is there, still build, push and log the reel, do not schedule it, and send the owner the links and captions to upload by hand.
 > - **vidIQ (connected 2026-12-24)** can schedule to TikTok and YouTube at no credit cost. Being tested with the 2026-12-24 reel. Check `log.json` notes and `vidiq_social_post_list` as well as Metricool to see what is already scheduled. Do not publish through vidIQ in a daily run until this note says the owner agreed to it.
 > - Photo carousels for TikTok: `make_photo_carousel.py` (1080x1920, big kit photo + colour panel), only when the owner asks. YouTube can't take them. The owner prefers real-looking photos to drawn animation (2026-12-24).
-> - Reels made but not yet out on TikTok/YouTube because of the limit: `drainage` (2026-12-23). (`plants-peace` was cancelled by the owner on 2026-12-24: do not use it unless he asks.) Use it before making a new one, after checking with Metricool and the log that they are not out already.
+> - Reels made but not yet out on TikTok/YouTube because of the limit: `drainage` (2026-12-23; use `media/2026-12-23/reel_v2.mp4` with the owner's wording fix of 2026-12-25, cover `reel_cover.jpg`). (`plants-peace` was cancelled by the owner on 2026-12-24: do not use it unless he asks.) Use it before making a new one, after checking with Metricool and the log that they are not out already.
 
 Every day: one image post (Instagram) and one reel (Instagram Reel + TikTok + YouTube Short), scheduled for **18:00 Kuwait time**, plus one Instagram story at **14:00** that teases the evening reel. (Metricool's best-time data, 2026-12-19: 10:00 is the strongest slot, 18:00 second; 20:00 is weak. Review after two weeks of real numbers.)
 Posts publish automatically (`autoPublish: true`). The owner chose this on 2026-12-19 because manual publishing only sends a reminder to the Metricool app, which he wasn't receiving. The run finishes hours before the first item goes out, and the final report lets him delete anything in Metricool before its time.
@@ -60,6 +60,8 @@ Posts publish automatically (`autoPublish: true`). The owner chose this on 2026-
 ## Kuwaiti dialect (owner's corrections; add each new one here)
 - «منو يدير **باله** على نباتاتك؟», not «يدير بالك». The pronoun follows the person doing the caring: هو يدير باله، هي تدير بالها، إنت دير بالك.
 - «كل ورقة **تسولف** عن وقتك», not «تحكي». Prefer everyday Kuwaiti words to standard or other-dialect ones.
+- «اللي يصرّف **صج**», not «صدق» (owner, 2026-12-25).
+- Drainage: «**فتحات صغيرة** تحت الأصيص», not «فتحة» (owner, 2026-12-25). A pot has several small holes.
 - Spelling: «النبتة»، «بذرة»، «ورقة» with ة, even when the owner's draft has ه.
 
 ## Rules
