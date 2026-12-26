@@ -162,3 +162,14 @@ with sync_playwright() as p:
         pg.set_content(f'{FONT}<body style="margin:0">{svg}</body>'); pg.wait_for_timeout(400); pg.screenshot(path=f"{out}/s{k}.png")
     b.close()
 print("ok", out)
+
+# Tall 1080x1920 version of the hook scene for the cover (scene centred, floor to the bottom).
+if len(sys.argv) > 2:
+    tall = ill["0"].replace('width="1080" height="1440" viewBox="0 0 1080 1440"', 'width="1080" height="1920" viewBox="0 -170 1080 1920"', 1)
+    tall = tall.replace('<rect width="1080" height="1440" fill="url(#bgWarm)"/>', '<rect y="-170" width="1080" height="1920" fill="url(#bgWarm)"/>', 1)
+    tall = tall.replace('<rect y="1180" width="1080" height="260" fill="#E7C996"/>', '<rect y="1180" width="1080" height="600" fill="#E7C996"/>', 1)
+    with sync_playwright() as p:
+        b = p.chromium.launch(); pg = b.new_page(viewport={"width": 1080, "height": 1920})
+        tmp = os.path.abspath(os.path.join(out, "_tall.html")); open(tmp, "w").write(f'{FONT}<body style="margin:0">{tall}</body>')
+        pg.goto("file://" + tmp); pg.wait_for_timeout(400); pg.screenshot(path=sys.argv[2]); b.close(); os.remove(tmp)
+    print("ok", sys.argv[2])
