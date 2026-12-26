@@ -1,0 +1,42 @@
+{
+"scenes": [
+{
+"photo": "../../media/2026-12-26/ill3/s0.png",
+"ar": "الصغار اللي حول الألوفيرا… لا تذبهم!",
+"en": "Those babies around your aloe? Don't toss them!",
+"dur": 3.0,
+"size": 58
+},
+{
+"photo": "../../media/2026-12-26/ill3/s1.png",
+"ar": "اختار صغير طوله حوالي ٨ سم، وله جذور.",
+"en": "Pick a pup about 8 cm tall with its own roots.",
+"dur": 3.6
+},
+{
+"photo": "../../media/2026-12-26/ill3/s2.png",
+"ar": "طلّع النبتة من الأصيص، وافصل الصغير بشويش مع جذوره.",
+"en": "Take the plant out and gently separate the pup, roots and all.",
+"dur": 4.0,
+"size": 58
+},
+{
+"photo": "../../media/2026-12-26/ill3/s3.png",
+"ar": "خلّه ينشف يومين في مكان ظل.",
+"en": "Let it dry for two days in the shade.",
+"dur": 3.4
+},
+{
+"photo": "../../media/2026-12-26/ill3/s4.png",
+"ar": "ازرعه بتربة صبار في أصيص فيه فتحات، واسقه بس لما تنشف التربة.",
+"en": "Plant it in cactus mix in a pot with holes. Water only when the soil is dry.",
+"dur": 4.4,
+"size": 54
+}
+],
+"end": {
+"ar": "نبتة وحدة… وصارت عندك عايلة",
+"en": "One plant, a whole family",
+"dur": 3.0
+}
+}
