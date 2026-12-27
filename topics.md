@@ -58,6 +58,7 @@ Format: `id` · months (all = any month) · post or reel idea
 - `myth-ice` · all · Myth vs fact: ice cubes for watering
 - `myth-coffee` · all · Myth vs fact: coffee grounds
 - `myth-talk` · all · Myth vs fact: talking to plants
+- `myth-sugar` · all · Myth vs fact: sugar in plant water (cut flowers are the exception: flower-food sachet)
 - `quiz-guess` · all · Guess the plant (reel: close-up design, answer at the end)
 - `balcony-hot` · 4,5,6,7,8,9 · Plants that survive a hot balcony
 - `office-plants` · all · Plants for the office desk
