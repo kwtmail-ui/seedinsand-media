@@ -284,5 +284,14 @@
   ],
   "note": "Owner asked for a post; Instagram is Muse's, so a TikTok photo carousel on his choice. Files sent to upload by hand. Kit photos: AI flag on. 2026-12-28 (owner): he uploaded everything handed over to him by hand, each at its time. This is out: do not reuse it.",
   "status": "out"
+ },
+ {
+  "date": "2026-12-29",
+  "kind": "reel",
+  "topic": "potw-damask-rose",
+  "title": "ماي الورد اللي بمطبخك؟ يطلع من هالوردة! (plant of the week: Damask rose; sun, drainage, deep watering, spring bloom, prune after flowering; design scenes)",
+  "photos": [],
+  "note": "Metricool monthly limit still reached (resets 2027-01-01): not scheduled. Handed over to the owner (links, TikTok caption, YouTube title and description) to upload by hand for 2026-12-29 18:00 on TikTok and YouTube. Per the owner's 2026-12-28 rule, counted as out. Cover made from a clean background (specs/2026-12-29/cover_bg.py) because make_cover's title box overlaps design-scene text. No kit photos: AI flags false.",
+  "status": "out"
  }
 ]
