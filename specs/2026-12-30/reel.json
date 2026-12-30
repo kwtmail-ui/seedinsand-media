@@ -1,0 +1,6 @@
+{"scenes":[
+{"big":"☕","ar":"ترمي تفل القهوة على نبتتك؟","en":"Dumping coffee grounds on your plant?","dur":3.0,"bg":"#46482F"},
+{"big":"❌","ar":"خرافة إنه يحمّض التربة! التفل المستعمل تقريباً متعادل.","en":"Myth: used grounds are close to neutral. They won't make soil acidic.","dur":4.8,"bg":"#FFF1DA","size":76},
+{"big":"🪨","ar":"وإذا كثّرته، يصير قشرة تسد الماي والهوا عن الجذور.","en":"Pile it on and it forms a crust that keeps water and air from the roots.","dur":5.0,"bg":"#E9CB8D","size":76},
+{"big":"✅","ar":"الصج؟ حطه بالكمبوست… أو رش طبقة خفيفة بس.","en":"The truth: compost it, or use only a thin layer.","dur":4.6,"bg":"#F7BD8D","size":78}],
+"end":{"ar":"القهوة لك… والكمبوست لنبتتك 🌱","en":"Coffee for you, compost for your plant","dur":3.4}}
