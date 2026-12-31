@@ -302,5 +302,14 @@
   "photos": [],
   "note": "Metricool monthly limit still reached (resets 2027-01-01): not scheduled. Handed over to the owner (links, TikTok caption, YouTube title and description) to upload by hand for 2026-12-30 18:00 on TikTok and YouTube. Per the owner's 2026-12-28 rule, counted as out. Cover from a clean background (specs/2026-12-30/cover_bg.py). Facts: Penn State and Univ. of Missouri Extension. No kit photos: AI flags false.",
   "status": "out"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "reel",
+  "topic": "cal-jan",
+  "title": "تبي قرار لـ٢٠٢٧ تقدر تلتزم فيه صج؟ (what to plant in January: spinach, coriander, parsley; radish in 3-4 weeks; pot with holes, light soil, sun; list; design scenes)",
+  "photos": [],
+  "note": "Metricool December limit still reached (resets 2027-01-01): not scheduled. Handed over to the owner (links, TikTok caption, YouTube title and description) to upload by hand for 2026-12-31 18:00 on TikTok and YouTube. Per the owner's 2026-12-28 rule, counted as out. Cover from a clean background (specs/2026-12-31/cover_bg.py). Facts: BBC Good Food ME (spinach, coriander, parsley Oct-Mar, Gulf), growbycity Kuwait City (radish Nov-Feb, 22-30 days). No kit photos: AI flags false.",
+  "status": "out"
  }
 ]
