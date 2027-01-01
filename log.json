@@ -311,5 +311,14 @@
   "photos": [],
   "note": "Metricool December limit still reached (resets 2027-01-01): not scheduled. Handed over to the owner (links, TikTok caption, YouTube title and description) to upload by hand for 2026-12-31 18:00 on TikTok and YouTube. Per the owner's 2026-12-28 rule, counted as out. Cover from a clean background (specs/2026-12-31/cover_bg.py). Facts: BBC Good Food ME (spinach, coriander, parsley Oct-Mar, Gulf), growbycity Kuwait City (radish Nov-Feb, 22-30 days). No kit photos: AI flags false.",
   "status": "out"
+ },
+ {
+  "date": "2027-01-01",
+  "kind": "reel",
+  "topic": "lesson-tomato-pot",
+  "title": "درس الأسبوع: طماط من بلكونتك (Lesson of the week, Friday: cherry/dwarf seedling from the nursery, ~20 L pot with small holes + potting mix, plant deep + stake, 6+ h sun, morning watering at the roots; design scenes)",
+  "photos": [],
+  "note": "Scheduled in Metricool for 2027-01-01 18:00 Kuwait, tiktok + youtube, autoPublish true (post id 497472098, uuid 7349777151903747655). First Metricool post of January (limit reset). Cover from a clean background (specs/2027-01-01/cover_bg.py). Facts: UC Master Gardeners Contra Costa (containers: 6-8 h sun, 5 gal/18-24 in pots, drainage holes, potting mix, plant deep, stake/cage, water in the morning at the base, determinate/dwarf/cherry types); Al Rai (tomatoes grow well in Kuwait in winter and spring). No kit photos: AI flags false.",
+  "status": "scheduled"
  }
 ]
