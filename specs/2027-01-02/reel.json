@@ -1,0 +1,39 @@
+{
+"scenes": [
+{
+"big": "☀️",
+"ar": "تسقي نبتتك الظهر؟ الشمس تشرب قبلها!",
+"en": "Watering at noon? The sun drinks first!",
+"dur": 2.9,
+"bg": "#46482F"
+},
+{
+"big": "🌅",
+"ar": "اسقها الصبح بدري: الماي يوصل للجذور، والورق ينشف بسرعة.",
+"en": "Water early morning: it soaks to the roots and leaves dry fast.",
+"dur": 4.0,
+"bg": "#FFF1DA",
+"size": 76
+},
+{
+"big": "🌙",
+"ar": "بالليل؟ الورق يظل مبلول… وهذا يجيب الفطريات.",
+"en": "At night? Leaves stay wet, and that invites fungus.",
+"dur": 3.8,
+"bg": "#E9CB8D"
+},
+{
+"big": "👆",
+"ar": "وبالشتا؟ دخّل صبعك بالتربة: ناشفة؟ اسقها. رطبة؟ اصبر.",
+"en": "In winter? Finger in the soil: dry, water. Damp, wait.",
+"dur": 4.2,
+"bg": "#F7BD8D",
+"size": 76
+}
+],
+"end": {
+"ar": "الصبح بدري… ونبتتك تشكرك 🌱",
+"en": "Early morning, and your plant thanks you",
+"dur": 3.0
+}
+}
