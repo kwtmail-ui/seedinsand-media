@@ -320,5 +320,14 @@
   "photos": [],
   "note": "Scheduled in Metricool for 2027-01-01 18:00 Kuwait, tiktok + youtube, autoPublish true (post id 497472098, uuid 7349777151903747655). First Metricool post of January (limit reset). Cover from a clean background (specs/2027-01-01/cover_bg.py). Facts: UC Master Gardeners Contra Costa (containers: 6-8 h sun, 5 gal/18-24 in pots, drainage holes, potting mix, plant deep, stake/cage, water in the morning at the base, determinate/dwarf/cherry types); Al Rai (tomatoes grow well in Kuwait in winter and spring). No kit photos: AI flags false.",
   "status": "scheduled"
+ },
+ {
+  "date": "2027-01-02",
+  "kind": "reel",
+  "topic": "water-time",
+  "title": "تسقي نبتتك الظهر؟ الشمس تشرب قبلها! (single tip: water early morning, not at noon or night; in winter check the soil with a finger first; design scenes)",
+  "photos": [],
+  "note": "Scheduled in Metricool for 2027-01-02 18:00 Kuwait, tiktok + youtube, autoPublish true (post id 499156263, uuid -7928874825893459792). Metricool echoed timezone Indian/Mayotte (also UTC+3). Cover from a clean background (specs/2027-01-02/cover_bg.py). Facts: Iowa State Extension (early morning: little evaporation loss, leaves dry quickly; wet foliage overnight means more disease), Univ. of Kentucky (winter: less light, water less, finger an inch into the soil, water when dry). No kit photos: AI flags false. Windsor instagram connector has no account selected, so Instagram history was not read this run.",
+  "status": "scheduled"
  }
 ]
